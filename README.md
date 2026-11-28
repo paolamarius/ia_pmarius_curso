@@ -9,3 +9,6 @@ Este proyecto es de mi clase de Claude del Qlab
 ## fuentes de datos
 1. ENAHO
 2. Censo
+3. ENAPRES
+4. ENDES
+5. Encuesta Empleo

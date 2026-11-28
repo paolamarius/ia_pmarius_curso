@@ -5,3 +5,7 @@ Este proyecto es de mi clase de Claude del Qlab
 1. Abancay
 2. Lima
 3. Piura
+
+## fuentes de datos
+1. ENAHO
+2. Censo
